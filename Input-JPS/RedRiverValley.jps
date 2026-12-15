@@ -1,0 +1,15 @@
+{
+  "page_config": {
+    "biaoti_font": "HeiTi-1",
+    "body_margin_top": 60,
+    "footer_credit": true,
+    "footer_credit_position": "top_left",
+    "footer_page_number": "number",
+    "footer_page_number_position": "center",
+    "geci_font": "HeiTi-1",
+    "height_shengbu": 20,
+    "margin_top": 80,
+    "shuzi_font": "Bold"
+  },
+  "code": "#============================以下为描述头定义==========================\nV: 1.0\nB: Red River Valley\nD: G\nP: 4/4\n#============================以下开始简谱主体==========================\nQ: 5/&zkh 4/ |: 3 3/ 2/ 1 2/ 3/ | 5/ (4. 4) 6,/~ 6,/ | 5, 7,/ 1/ 2 3/ 2/ |\nC:\n\nQ1: 1 - -&ykh 5,/ 1/ | 3 3/ 3/ 3 2/ 3/ | 2/ (1. 1/) 0/ 5,/~ 8~ 1/ |\nC1: @From/ this/ val-/ ley/ they/ say/ you/ are/ go-/ ing~./ @@We/ @will/\nC2: @Come/ and/ sit/ by/ my/ side/ Oh/ my/ dar-/ ling~./  @@Do/ @not/\nQ2: 0 0 0 5,/ 1/ | 1 1/ 1/ 1 7,/ 1/ | 7,/ (6,. 6,/) 0/ 5,/ 1/ |\n\n\nQ1: 3 1/ 3/ 5 4/ 3/ | 2 - - 8 5/ 4/ | 3 3/ 2/ 1 2/ 3/ |\nC1: miss/ your/ bright/ eyes/ and/ sweet/ smile~,/ For/ they/ say/ you/ are/ tak-/ ing/ the/\nC2: hast-/ en/ to/ bid/ me/ a-/ dieu~./ But/ re-/ mem-/ ber/ the/ Red/ Riv-/ ver/\nQ2: 1 1/ 1/ 1 1/ 1/ | 7, - - 8 3/ 2/ | 1 1/ 7,/ 6, 7,/ 1/ |\n\nQ1: 5/ (4. 4/) 0/ 6,/ 6,/ | 5, 7,/ 1/ 2 3/~ 8~ 2/ |[\"1.\" 1 - - 8 5/&zkh 4/ :|][\"2.\" 1 - - 0 ||]\nC1: sun-/ shine~,/ @@That/ has/ bright-/ ened/ our/ path-/ way/ @a-/ while~./\nC2: Val-/ ley~,/ @@And/ the/ cow-/ boy/ who/ loved/ you/ @so/ @@@@true~./\nQ2: 7,/ (6,. 6,/) 0/ 6,/ 6,/ | 5, 5,/ 5,/ 5, 5,/~ 8~ 5,/ | 1 - - 0 :| 1 - - 0 ||"
+}
